@@ -253,7 +253,7 @@ def export_pdf():
     fichier = filedialog.asksaveasfilename(
         defaultextension=".pdf",
         filetypes=[("Fichier PDF", "*.pdf")],
-        title="Enregistrer le rapport PDF"a
+        title="Enregistrer le rapport PDF"
 )
 if not fichier:
     pdf = FPDF()
