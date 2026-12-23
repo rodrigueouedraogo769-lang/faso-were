@@ -1,4 +1,7 @@
-import tkinter as tk
+try:
+    import tkinter as tk
+except:
+   tk = None 
 from flask import Flask
 app = Flask(__name__)
 @app.route("/")
@@ -159,8 +162,10 @@ if __name__ == "__main__":
 
 
 
-
+try:
 from tkinter import ttk, messagebox, filedialog
+except:
+   ttk = None
 from datetime import date
 #Graphiques Tkinter / Matplotlib : natalité, mortalité, ventes, dépenses et production.
 import matplotlib.pyplot as plt
@@ -246,7 +251,7 @@ def export_pdf():
     fichier = filedialog.asksaveasfilename(
         defaultextension=".pdf",
         filetypes=[("Fichier PDF", "*.pdf")],
-        title="Enregistrer le rapport PDF"
+        title="Enregistrer le rapport PDF"a
 )
 if not fichier:
     pdf = FPDF()
