@@ -163,13 +163,15 @@ if __name__ == "__main__":
 
 
 try:
-from tkinter import ttk, messagebox, filedialog
+    from tkinter import ttk, messagebox, filedialog
 except:
    ttk = None
+   messagebox = None
+   filedialog = None 
 from datetime import date
 #Graphiques Tkinter / Matplotlib : natalité, mortalité, ventes, dépenses et production.
-import matplotlib.pyplot as plt
-from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
+#import matplotlib.pyplot as plt
+#from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 def show_rapports_design(self):
     win = tk.Toplevel(self.root)
     win.title("DRIGO - Rapports")
